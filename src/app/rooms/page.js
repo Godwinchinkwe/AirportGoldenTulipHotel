@@ -70,14 +70,11 @@ export default function RoomsPage() {
 
     {
       id: "suite",
-
       title: "Luxury Suite Near Lagos International Airport",
-
       description:
         "Ultimate luxury with separate living area",
 
       price: 300000,
-
       image: Suite,
 
       features: [
@@ -89,7 +86,6 @@ export default function RoomsPage() {
       ],
 
       category: "luxury",
-
       capacity: 4,
     },
   ];
